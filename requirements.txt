@@ -1,0 +1,20 @@
+
+# Data Analysis
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Environment Variables
+python-dotenv
+
+# Testing
+pytest
+httpx
